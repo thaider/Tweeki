@@ -39,7 +39,7 @@
 		"MagicWordMagicWords": "TweekiHooks::onMagicWordMagicWords",
 		"MagicWordwgVariableIDs": "TweekiHooks::onMagicWordwgVariableIDs",
 		"InternalParseBeforeLinks": "TweekiHooks::onInternalParseBeforeLinks",
-		"BeforePageDisplay": "TweekiHooks::onBeforePageDisplay",
+		"OutputPageBeforeHTML": "TweekiHooks::onOutputPageBeforeHTML",
 		"OutputPageBodyAttributes": "TweekiHooks::onOutputPageBodyAttributes",
 		"HtmlPageLinkRendererEnd" : "TweekiHooks::onHtmlPageLinkRendererEnd",
 		"SelfLinkBegin" : "TweekiHooks::onSelfLinkBegin"
