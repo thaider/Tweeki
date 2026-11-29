@@ -83,10 +83,10 @@ class TweekiHooks {
 	 * Adding modules
 	 *
 	 * @param OutputPage $out The OutputPage object.
-	 * @param Skin $skin Skin object that will be used to generate the page
+	 * @param string &$text Text that will be displayed, in HTML
 	 */
-	public static function onBeforePageDisplay( OutputPage $out, Skin $skin ) {
-		if( $skin->getSkinName() == 'tweeki' ) {
+	public static function onOutputPageBeforeHTML( OutputPage $out, string &$text ) {
+		if( $out->getSkin()->getSkinName() == 'tweeki' ) {
 			$config = \MediaWiki\MediaWikiServices::getInstance()->getConfigFactory()->makeConfig( 'tweeki' );
 
 			$styles = [];
